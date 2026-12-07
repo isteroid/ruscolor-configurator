@@ -1,0 +1,47 @@
+{
+  "_comment": "PLACEHOLDER example prices in RUB per kg. Not a real price list — replace items and fallback before showing these numbers to customers. The UI marks fallback rows with ui.priceApproximate from src/content.json («ориентировочная цена»). Keys starting with _ are ignored.",
+  "version": 1,
+  "currency": "RUB",
+  "unit": "kg",
+  "textures": ["glossy", "matte", "shagreen", "matte_shagreen", "muar"],
+  "fallback": {
+    "approximate": true,
+    "byTexture": {
+      "glossy": 540,
+      "matte": 565,
+      "shagreen": 595,
+      "matte_shagreen": 620,
+      "muar": 665
+    }
+  },
+  "items": {
+    "1003": { "glossy": 560, "matte": 585, "shagreen": 615, "matte_shagreen": 640, "muar": 685 },
+    "1013": { "glossy": 400, "matte": 425, "shagreen": 455, "matte_shagreen": 480, "muar": 525 },
+    "1014": { "glossy": 405, "matte": 430, "shagreen": 460, "matte_shagreen": 485, "muar": 530 },
+    "1015": { "glossy": 410, "matte": 435, "shagreen": 465, "matte_shagreen": 490, "muar": 535 },
+    "2004": { "glossy": 590, "matte": 615, "shagreen": 645, "matte_shagreen": 670, "muar": 715 },
+    "3005": { "glossy": 620, "matte": 645, "shagreen": 675, "matte_shagreen": 700, "muar": 745 },
+    "3020": { "glossy": 640, "matte": 665, "shagreen": 695, "matte_shagreen": 720, "muar": 765 },
+    "5005": { "glossy": 610, "matte": 635, "shagreen": 665, "matte_shagreen": 690, "muar": 735 },
+    "5010": { "glossy": 600, "matte": 625, "shagreen": 655, "matte_shagreen": 680, "muar": 725 },
+    "5015": { "glossy": 590, "matte": 615, "shagreen": 645, "matte_shagreen": 670, "muar": 715 },
+    "6005": { "glossy": 580, "matte": 605, "shagreen": 635, "matte_shagreen": 660, "muar": 705 },
+    "6018": { "glossy": 570, "matte": 595, "shagreen": 625, "matte_shagreen": 650, "muar": 695 },
+    "7004": { "glossy": 425, "matte": 450, "shagreen": 480, "matte_shagreen": 505, "muar": 550 },
+    "7016": { "glossy": 450, "matte": 475, "shagreen": 505, "matte_shagreen": 530, "muar": 575 },
+    "7021": { "glossy": 445, "matte": 470, "shagreen": 500, "matte_shagreen": 525, "muar": 570 },
+    "7024": { "glossy": 455, "matte": 480, "shagreen": 510, "matte_shagreen": 535, "muar": 580 },
+    "7035": { "glossy": 420, "matte": 445, "shagreen": 475, "matte_shagreen": 500, "muar": 545 },
+    "7040": { "glossy": 430, "matte": 455, "shagreen": 485, "matte_shagreen": 510, "muar": 555 },
+    "8014": { "glossy": 480, "matte": 505, "shagreen": 535, "matte_shagreen": 560, "muar": 605 },
+    "8017": { "glossy": 470, "matte": 495, "shagreen": 525, "matte_shagreen": 550, "muar": 595 },
+    "8019": { "glossy": 475, "matte": 500, "shagreen": 530, "matte_shagreen": 555, "muar": 600 },
+    "9003": { "glossy": 395, "matte": 420, "shagreen": 450, "matte_shagreen": 475, "muar": 520 },
+    "9005": { "glossy": 415, "matte": 440, "shagreen": 470, "matte_shagreen": 495, "muar": 540 },
+    "9006": { "glossy": 720, "matte": 745, "shagreen": 775, "matte_shagreen": 800, "muar": 845 },
+    "9007": { "glossy": 730, "matte": 755, "shagreen": 785, "matte_shagreen": 810, "muar": 855 },
+    "9010": { "glossy": 400, "matte": 425, "shagreen": 455, "matte_shagreen": 480, "muar": 525 },
+    "9011": { "glossy": 418, "matte": 443, "shagreen": 473, "matte_shagreen": 498, "muar": 543 },
+    "9016": { "glossy": 390, "matte": 415, "shagreen": 445, "matte_shagreen": 470, "muar": 515 }
+  }
+}

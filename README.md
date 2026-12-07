@@ -68,4 +68,4 @@ The form does not call a server. Submit only shows `ui.form.success`.
 
 ### Pages
 
-`.github/workflows/pages.yml` builds `dist` and deploys with `actions/configure-pages`, `actions/upload-pages-artifact`, and `actions/deploy-pages` on every push to `main`. The repository Pages source has to be **GitHub Actions** (`build_type: workflow`).
+`.github/workflows/pages.yml` builds `dist` and deploys with `actions/configure-pages`, `actions/upload-pages-artifact`, and `actions/deploy-pages` on every push to `main`. `configure-pages` is called with `enablement: true`, so the first successful run turns Pages on for GitHub Actions (`build_type: workflow`) if it is not already on.
